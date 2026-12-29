@@ -1,1 +1,4 @@
 *.pack -text
+
+*.exe -text
+*.apk -text
